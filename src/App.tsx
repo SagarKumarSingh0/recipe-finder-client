@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { Shield } from "lucide-react";
 import { AdminDashboard } from "./pages/AdminDashboard";
 import { SellerRegisterModal } from "./components/modals/SellerRegisterModal";
 import { CheckoutModal } from "./components/modals/CheckoutModal";

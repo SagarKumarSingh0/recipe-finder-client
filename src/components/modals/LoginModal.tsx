@@ -33,7 +33,7 @@ export function LoginModal({ open, onClose }: { open: boolean; onClose: () => vo
           // Form se data nikaalo
           const form = e.currentTarget;
           const nameInput = form.elements.namedItem("name") as HTMLInputElement;
-          const emailInput = form.elements.namedItem("email") as HTMLInputElement;
+         
           
           const enteredName = nameInput.value.trim();
           

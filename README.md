@@ -1,3 +1,10 @@
+# 🍔 Recipe Finder — Frontend (Client)
+
+An AI-powered Recipe Finder platform...
+
+## 🚀 Live Demo
+Check out the live website: [Recipe Finder Client](https://recipe-finder-client-sand.vercel.app/)
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

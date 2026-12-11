@@ -73,3 +73,34 @@ export default defineConfig([
 ])
 
 ```
+
+
+# 🍔 Recipe Finder — Frontend (Client)
+
+An AI-powered Recipe Finder platform that helps users discover popular food recipes from around the world, explore YouTube cooking videos, and order food from nearby restaurants.
+
+## 🚀 Live Demo
+Check out the live website: [Recipe Finder Client](https://recipe-finder-client-sand.vercel.app/)
+
+## 🛠️ Tech Stack
+- **Framework:** React.js (Vite)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **Icons:** Lucide React
+- **Routing/State:** React Context API
+- **API Calls:** Axios
+
+## ✨ Features
+- **Global Discovery:** Explore cuisines from India, Italy, Japan, etc.
+- **Smart AI Assistant:** ChefMate AI powered by Google Gemini.
+- **YouTube Integration:** Watch cooking tutorials directly.
+- **Marketplace:** Order food, manage cart, and checkout.
+- **Multi-Role Dashboards:** Admin panel for approvals, Seller dashboard for menu management.
+
+## 💻 How to Run Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/SagarKumarSingh0/recipe-finder-client.git
+   cd recipe-finder-client

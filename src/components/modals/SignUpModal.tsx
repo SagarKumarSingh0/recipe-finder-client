@@ -21,7 +21,7 @@ export function SignUpModal({ open, onClose }: { open: boolean; onClose: () => v
 
     setLoading(true);
     try {
-      const res = await fetch("http://localhost:5000/api/email/send-otp", {
+      const res = await fetch("https://recipe-finder-api-mxr9.onrender.com/api/email/send-otp", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email: emailValue }),
@@ -50,7 +50,7 @@ export function SignUpModal({ open, onClose }: { open: boolean; onClose: () => v
 
     setLoading(true);
     try {
-      const res = await fetch("http://localhost:5000/api/email/verify-otp", {
+      const res = await fetch("https://recipe-finder-api-mxr9.onrender.com/api/email/verify-otp", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, otp: otpValue }),

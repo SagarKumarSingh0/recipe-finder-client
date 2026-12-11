@@ -20,7 +20,7 @@ export function SellerRegisterModal({ open, onClose }: { open: boolean; onClose:
     e.preventDefault();
     setLoading(true);
     try {
-      const res = await axios.post("http://localhost:5000/api/restaurants/register", formData);
+      const res = await axios.post("https://recipe-finder-api-mxr9.onrender.com/api/restaurants/register", formData);
       show(res.data.message);
       onClose();
     } catch (error: any) {

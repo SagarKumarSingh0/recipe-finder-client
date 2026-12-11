@@ -22,7 +22,7 @@ export function SellerDashboard() {
 
     try {
       // Backend ko data bhejo
-      await axios.post("http://localhost:5000/api/foods/add", {
+      await axios.post("https://recipe-finder-api-mxr9.onrender.com/api/foods/add", {
         name,
         price,
         description: "Delicious dish from our kitchen",

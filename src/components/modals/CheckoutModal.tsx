@@ -24,7 +24,7 @@ export function CheckoutModal({ open, onClose }: { open: boolean; onClose: () =>
     
     try {
       // Backend ko order bhejo
-      const response = await axios.post("http://localhost:5000/api/orders", {
+      const response = await axios.post("https://recipe-finder-api-mxr9.onrender.com/api/orders", {
         userEmail: userEmail,
         items: cart,
         totalAmount: subtotal,

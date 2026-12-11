@@ -12,8 +12,8 @@ export function MyOrdersModal({ open, onClose }: { open: boolean; onClose: () =>
     if (open && userEmail) {
       const fetchOrders = async () => {
         try {
-          const res = await axios.get(`http://localhost:5000/api/orders/${userEmail}`);
-          setOrders(res.data);
+          const res = await axios.get(`https://recipe-finder-api-mxr9.onrender.com/api/orders/${userEmail}`);
+           setOrders(res.data);
         } catch (err) {
           console.error("Failed to load orders", err);
         } finally {

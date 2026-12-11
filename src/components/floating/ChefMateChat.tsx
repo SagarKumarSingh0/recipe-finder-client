@@ -27,7 +27,7 @@ export function ChefMateChat() {
 
     try {
       // Backend API call (Real AI)
-      const res = await axios.post("http://localhost:5000/api/ai/chat", { message: text });
+      const res = await axios.post(`${import.meta.env.VITE_API_URL}/api/ai/chat`, { message: text });
       const reply = res.data.reply;
       
       setMsgs((m) => [...m, { from: "bot", text: reply }]);

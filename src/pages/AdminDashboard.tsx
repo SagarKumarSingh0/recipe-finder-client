@@ -11,7 +11,7 @@ export function AdminDashboard() {
   // Backend se pending restaurants fetch karo
   const fetchPending = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/restaurants/pending");
+      const res = await axios.get("https://recipe-finder-api-mxr9.onrender.com/api/restaurants/pending");
       setRestaurants(res.data);
     } catch (error) {
       show("Failed to load pending restaurants.");
@@ -27,7 +27,7 @@ export function AdminDashboard() {
   // Status update karo (Approve/Reject)
   const handleStatusUpdate = async (id: string, status: "approved" | "rejected") => {
     try {
-      await axios.put(`http://localhost:5000/api/restaurants/status/${id}`, { status });
+      await axios.put(`https://recipe-finder-api-mxr9.onrender.com/api/restaurants/status/${id}`, { status });
       show(`Restaurant ${status} successfully!`);
       fetchPending(); // List ko refresh karo
     } catch (error) {

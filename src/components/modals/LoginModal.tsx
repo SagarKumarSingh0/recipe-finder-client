@@ -36,7 +36,7 @@ export function LoginModal({ open, onClose }: { open: boolean; onClose: () => vo
           const emailInput = form.elements.namedItem("email") as HTMLInputElement;
           
           const enteredName = nameInput.value.trim();
-          const enteredEmail = emailInput.value.trim();
+          
           
           setUserName(enteredName || "Foodie"); // Jo naam type kiya wo save karo
           setIsLoggedIn(true);

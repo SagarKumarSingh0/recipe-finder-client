@@ -7,7 +7,7 @@ import { useToast } from "../../hooks/useToast";
 import type { FoodItem, DietFilter } from "../../types";
 
 export function PopularFood() {
-  const { selectedCuisine, selectedDiet, searchQuery, setSelectedDiet, wishlist, toggleWishlist, addToCart, setSearchQuery } = useApp();
+  const { selectedCuisine, selectedDiet, searchQuery, setSelectedDiet, wishlist, toggleWishlist, addToCart } = useApp();
   const { show } = useToast();
   
   const [foods, setFoods] = useState<FoodItem[]>([]);

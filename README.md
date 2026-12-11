@@ -104,3 +104,24 @@ Check out the live website: [Recipe Finder Client](https://recipe-finder-client-
    ```bash
    git clone https://github.com/SagarKumarSingh0/recipe-finder-client.git
    cd recipe-finder-client
+2. **Install dependencies:**
+
+bash
+npm install
+3. **Environment Variables:**
+Create a .env file in the root folder and add:
+
+env
+VITE_API_URL=http://localhost:5000
+(Note: Change this to your deployed backend URL if needed).
+
+4. **Run the development server:**
+
+bash
+npm run dev
+5. **Build for production:**
+
+bash
+npm run build
+**🤝 Contributing**
+This project is closed-source for now, but if you are interested in this project or want to collaborate, please send a request by opening an issue or contacting the owner.

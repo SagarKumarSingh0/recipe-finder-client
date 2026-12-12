@@ -3,12 +3,13 @@ import { X, UtensilsCrossed } from "lucide-react";
 import { useToast } from "../../hooks/useToast";
 import { useApp } from "../../context/AppContext";
 
-export function LoginModal({ open, onClose }: { open: boolean; onClose: () => void }) {
+export function LoginModal({ open, onClose, onOpenForgot }: { open: boolean; onClose: () => void; onOpenForgot: () => void }) {
   const { show } = useToast();
   const { setIsLoggedIn, setUserName } = useApp();
-  const [loginAs, setLoginAs] = useState<"customer" | "seller">("customer"); // <-- Naya Feature
+  const [loginAs, setLoginAs] = useState<"customer" | "seller">("customer");
   
   if (!open) return null;
+  
   return (
     <div className="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4" onClick={onClose}>
       <div onClick={(e) => e.stopPropagation()} className="bg-cream rounded-3xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-forestGreen/15 relative">
@@ -30,15 +31,11 @@ export function LoginModal({ open, onClose }: { open: boolean; onClose: () => vo
         <form onSubmit={(e) => { 
           e.preventDefault(); 
           
-          // Form se data nikaalo
           const form = e.currentTarget;
           const nameInput = form.elements.namedItem("name") as HTMLInputElement;
-         
-          
           const enteredName = nameInput.value.trim();
           
-          
-          setUserName(enteredName || "Foodie"); // Jo naam type kiya wo save karo
+          setUserName(enteredName || "Foodie");
           setIsLoggedIn(true);
           onClose(); 
           show(`Welcome back, ${enteredName || "Foodie"}!`); 
@@ -63,19 +60,28 @@ export function LoginModal({ open, onClose }: { open: boolean; onClose: () => vo
               type="text" 
               name="email"
               required 
-              placeholder="Enter your email or phone" // <-- Placeholder add kar do
-              className="..."
+              placeholder="Enter your email or phone" 
+              className="w-full px-4 py-3 rounded-2xl bg-white border border-forestGreen/15 text-sm focus:outline-none focus:border-brandOrange" 
             />
           </div>
 
           {/* Password Input */}
           <div>
-            <label className="block text-xs font-semibold text-forestGreen mb-1.5">Password</label>
+            <div className="flex justify-between items-center mb-1.5">
+              <label className="block text-xs font-semibold text-forestGreen">Password</label>
+              <button 
+                type="button" 
+                onClick={() => { onClose(); onOpenForgot(); }} 
+                className="text-xs font-bold text-brandOrange hover:underline"
+              >
+                Forgot Password?
+              </button>
+            </div>
             <input 
               type="password" 
               required 
-              placeholder="Enter your password" // <-- Placeholder add kar do
-              className="..."
+              placeholder="Enter your password"
+              className="w-full px-4 py-3 rounded-2xl bg-white border border-forestGreen/15 text-sm focus:outline-none focus:border-brandOrange" 
             />
           </div>
           

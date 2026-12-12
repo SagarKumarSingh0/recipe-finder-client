@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { ForgotPasswordModal } from "./components/modals/ForgotPasswordModal";
 import { AdminDashboard } from "./pages/AdminDashboard";
 import { SellerRegisterModal } from "./components/modals/SellerRegisterModal";
 import { CheckoutModal } from "./components/modals/CheckoutModal";
@@ -30,6 +31,7 @@ export default function App() {
   const [cartOpen, setCartOpen] = useState(false);
   const [sellerRegOpen, setSellerRegOpen] = useState(false);
   const [loginOpen, setLoginOpen] = useState(false);
+  const [forgotOpen, setForgotOpen] = useState(false);
   const [signUpOpen, setSignUpOpen] = useState(false);
   const [profileOpen, setProfileOpen] = useState(false);
   const [profileTab, setProfileTab] = useState<Tab>("profile");
@@ -95,9 +97,10 @@ export default function App() {
         <ChefMateChat />
         <CartDrawer open={cartOpen} onClose={() => setCartOpen(false)} onCheckout={() => setCheckoutOpen(true)} />
         <VideoModal video={video} onClose={() => setVideo(null)} onOrder={() => setCartOpen(true)} />
-        <LoginModal open={loginOpen} onClose={() => setLoginOpen(false)} />
+        <LoginModal open={loginOpen} onClose={() => setLoginOpen(false)} onOpenForgot={() => setForgotOpen(true)} />
         <SignUpModal open={signUpOpen} onClose={() => setSignUpOpen(false)} />
         <CheckoutModal open={checkoutOpen} onClose={() => setCheckoutOpen(false)} />
+        <ForgotPasswordModal open={forgotOpen} onClose={() => setForgotOpen(false)} />
         <ProfileModal 
           open={profileOpen} 
            onClose={() => setProfileOpen(false)} 
